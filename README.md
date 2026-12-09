@@ -27,5 +27,92 @@
   "education": "2nd-year B.E. Computer Science Engineering @ SIET",
   "focus": ["Full-Stack Web Dev", "AI Integration", "Software Engineering"],
   "goal": "Landing a high-impact Software/AI Internship",
-  "portfolio": "[https://profile-drab-nine.vercel.app/#contact](https://profile-drab-nine.vercel.app/#contact)"
+  "portfolio": "https://profile-drab-nine.vercel.app/#contact"
 }
+```
+
+---
+
+### `>_ ./tech_stack.sh`
+
+<div align="center">
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00FF00)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00FF00)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00FF00)
+![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00FF00)
+![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00FF00)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00FF00)
+
+**Frontend & Real-Time**  
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00FF00)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=00FF00)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00FF00)
+![WebRTC](https://img.shields.io/badge/WebRTC-0d1117?style=for-the-badge&logo=webrtc&logoColor=00FF00)
+
+**Backend & AI Integration**  
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00FF00)
+![Express.js](https://img.shields.io/badge/Express.js-0d1117?style=for-the-badge&logo=express&logoColor=00FF00)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00FF00)
+![Google Gemini](https://img.shields.io/badge/Gemini_AI-0d1117?style=for-the-badge&logo=googlegemini&logoColor=00FF00)
+
+**Databases & Tools**  
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=00FF00)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00FF00)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00FF00)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=00FF00)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=00FF00)
+
+</div>
+
+---
+
+### `>_ ls -la featured_projects/`
+
+| Project Node | Description | Access Protocol |
+| :--- | :--- | :---: |
+| **ZeroLeak-Scan** | Automated bug review and scanning tool with daily report automation. | [\[Execute\]](https://github.com/sampreethg/ZeroLeak-Scan) |
+| **smart-library-book-locator** | Full-stack library management and precise book positioning system. | [\[Execute\]](https://github.com/sampreethg/smart-library-book-locator) |
+| **FormFlow AI** | Multilingual voice-to-form generation utilizing localized AI models. | [\[Execute\]](https://github.com/sampreethg/FormFlow-AI) |
+| **answer-script-evaluation** | AI-powered grading and evaluation system (built with Gemini Vision OCR). | [\[Execute\]](https://github.com/sampreethg/answer-script-evaluation) |
+| **Nexus_Meet** | Real-time video conferencing and virtual meeting application. | [\[Execute\]](https://github.com/sampreethg/Nexus_Meet) |
+
+---
+
+### `>_ cat github_telemetry.log`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=sampreethg&show_icons=true&bg_color=0d1117&title_color=00FF00&text_color=c9d1d9&icon_color=00FF00&border_color=00FF00&hide_border=false" alt="Sampreeth's GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sampreethg&layout=compact&bg_color=0d1117&title_color=00FF00&text_color=c9d1d9&border_color=00FF00&hide_border=false" alt="Top Languages" height="170" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=sampreethg&background=0d1117&border=00FF00&stroke=00FF00&ring=00FF00&fire=00FF00&currStreakNum=00FF00&sideNums=c9d1d9&currStreakLabel=00FF00&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" />
+
+</div>
+
+---
+
+### `>_ netstat -an | grep CONNECTED`
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00FF00)](https://profile-drab-nine.vercel.app/#contact)
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00FF00)](https://github.com/sampreethg)
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00FF00)](mailto:sampreeth032@gmail.com)
+
+</div>
+
+<!--
+### `>_ ./spotify_now_playing.sh`
+<div align="center">
+  <a href="https://open.spotify.com/">
+    <img src="https://your-spotify-vercel-app.vercel.app/api/now-playing" alt="Spotify Now Playing" />
+  </a>
+</div>
+
+### `>_ cat wakatime_metrics.log`
+[![WakaTime](https://github-readme-stats.vercel.app/api/wakatime?username=sampreethg&bg_color=0d1117&title_color=00FF00&text_color=c9d1d9&border_color=00FF00)](https://wakatime.com/@sampreethg)
+-->
