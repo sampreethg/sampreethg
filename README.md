@@ -70,7 +70,6 @@
 
 ### `>_ ls -la featured_projects/`
 
-<<<<<<< HEAD
 #### `// AI, RAG & Machine Learning`
 
 | Project Node | Stack | Description | Access |
@@ -93,15 +92,6 @@
 | **E_commerce_webpage** | ![HTML](https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=00FF00) | Responsive e-commerce storefront web application. | [\[Execute\]](https://github.com/sampreethg/E_commerce_webpage) |
 | **My_Portfolio-** | ![HTML](https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=00FF00) | Personal developer portfolio website. | [\[Execute\]](https://github.com/sampreethg/My_Portfolio-) |
 | **School_time_table** *(Private)* | ![TypeScript](https://img.shields.io/badge/TS-0d1117?style=flat-square&logo=typescript&logoColor=00FF00) | Automated school timetable scheduling system. | `Private` |
-=======
-| Project Node | Description | Access Protocol |
-| :--- | :--- | :---: |
-| **ZeroLeak-Scan** | Automated bug review and scanning tool with daily report automation. | [\[Execute\]](https://github.com/sampreethg/ZeroLeak-Scan) |
-| **smart-library-book-locator** | Full-stack library management and precise book positioning system. | [\[Execute\]](https://github.com/sampreethg/smart-library-book-locator) |
-| **FormFlow AI** | Multilingual voice-to-form generation utilizing localized AI models. | [\[Execute\]](https://github.com/sampreethg/FormFlow-AI) |
-| **answer-script-evaluation** | AI-powered grading and evaluation system (built with Gemini Vision OCR). | [\[Execute\]](https://github.com/sampreethg/answer-script-evaluation) |
-| **Nexus_Meet** | Real-time video conferencing and virtual meeting application. | [\[Execute\]](https://github.com/sampreethg/Nexus_Meet) |
->>>>>>> 15dd727a18c0062ab7f01e232d45a9a90d4bf2f4
 
 ---
 
@@ -120,7 +110,6 @@
 
 ---
 
-<<<<<<< HEAD
 ### `>_ tail -f learning_and_development.log` *(Continuous Learning & Development)*
 
 - **AI Systems & Local LLMs:** Experimenting with quantization, Ollama, FAISS vector indexing, and multi-agent orchestration.
@@ -177,9 +166,6 @@
 ---
 
 ### `>_ netstat -an | grep CONNECTED` *(Professional Contact)*
-=======
-### `>_ netstat -an | grep CONNECTED`
->>>>>>> 15dd727a18c0062ab7f01e232d45a9a90d4bf2f4
 
 <div align="center">
 
