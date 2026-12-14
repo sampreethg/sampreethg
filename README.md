@@ -70,6 +70,30 @@
 
 ### `>_ ls -la featured_projects/`
 
+<<<<<<< HEAD
+#### `// AI, RAG & Machine Learning`
+
+| Project Node | Stack | Description | Access |
+| :--- | :---: | :--- | :---: |
+| **ZeroLeak-Scan** | ![TypeScript](https://img.shields.io/badge/TS-0d1117?style=flat-square&logo=typescript&logoColor=00FF00) | Automated bug review and scanning tool with daily report automation. | [\[Execute\]](https://github.com/sampreethg/ZeroLeak-Scan) |
+| **FormFlow-AI** | ![TypeScript](https://img.shields.io/badge/TS-0d1117?style=flat-square&logo=typescript&logoColor=00FF00) | Multilingual voice-to-form generation utilizing localized AI models. | [\[Execute\]](https://github.com/sampreethg/FormFlow-AI) |
+| **University Knowledge Assistant** | ![Python](https://img.shields.io/badge/PY-0d1117?style=flat-square&logo=python&logoColor=00FF00) | Offline-capable, citation-grounded RAG assistant for academic regulations (Streamlit, FAISS, SQLite, local Qwen 2.5 Coder via Ollama). | [\[Execute\]](https://github.com/sampreethg/-Intelligent-University-Knowledge-Assistant) |
+| **answer-script-evaluation** | ![HTML](https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=00FF00) | AI-powered grading and evaluation system built with Gemini Vision OCR. | [\[Execute\]](https://github.com/sampreethg/answer-script-evaluation) |
+| **ai-teacher** | ![TypeScript](https://img.shields.io/badge/TS-0d1117?style=flat-square&logo=typescript&logoColor=00FF00) | AI-powered interactive teaching and learning assistant. | [\[Execute\]](https://github.com/sampreethg/ai-teacher) |
+| **Customer-Churn-Prediction** | ![Python](https://img.shields.io/badge/PY-0d1117?style=flat-square&logo=python&logoColor=00FF00) | Machine learning model for predicting customer churn. | [\[Execute\]](https://github.com/sampreethg/Customer-Churn-Prediction) |
+| **Movie-Recommendation-System** | ![Python](https://img.shields.io/badge/PY-0d1117?style=flat-square&logo=python&logoColor=00FF00) | Content and collaborative filtering movie recommendation engine. | [\[Execute\]](https://github.com/sampreethg/Movie-Recommendation-System) |
+
+#### `// Full-Stack & Web Applications`
+
+| Project Node | Stack | Description | Access |
+| :--- | :---: | :--- | :---: |
+| **Nexus_Meet** | ![JavaScript](https://img.shields.io/badge/JS-0d1117?style=flat-square&logo=javascript&logoColor=00FF00) | Real-time video conferencing and virtual meeting application. | [\[Execute\]](https://github.com/sampreethg/Nexus_Meet) |
+| **smart-library-book-locator** | ![HTML](https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=00FF00) | Web-based system to quickly locate books in a college library using title/author search with exact shelf location details. | [\[Execute\]](https://github.com/sampreethg/smart-library-book-locator) |
+| **Resume-Builder** | ![JavaScript](https://img.shields.io/badge/JS-0d1117?style=flat-square&logo=javascript&logoColor=00FF00) | Interactive web-based resume builder and formatter. | [\[Execute\]](https://github.com/sampreethg/Resume-Builder) |
+| **E_commerce_webpage** | ![HTML](https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=00FF00) | Responsive e-commerce storefront web application. | [\[Execute\]](https://github.com/sampreethg/E_commerce_webpage) |
+| **My_Portfolio-** | ![HTML](https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=00FF00) | Personal developer portfolio website. | [\[Execute\]](https://github.com/sampreethg/My_Portfolio-) |
+| **School_time_table** *(Private)* | ![TypeScript](https://img.shields.io/badge/TS-0d1117?style=flat-square&logo=typescript&logoColor=00FF00) | Automated school timetable scheduling system. | `Private` |
+=======
 | Project Node | Description | Access Protocol |
 | :--- | :--- | :---: |
 | **ZeroLeak-Scan** | Automated bug review and scanning tool with daily report automation. | [\[Execute\]](https://github.com/sampreethg/ZeroLeak-Scan) |
@@ -77,6 +101,7 @@
 | **FormFlow AI** | Multilingual voice-to-form generation utilizing localized AI models. | [\[Execute\]](https://github.com/sampreethg/FormFlow-AI) |
 | **answer-script-evaluation** | AI-powered grading and evaluation system (built with Gemini Vision OCR). | [\[Execute\]](https://github.com/sampreethg/answer-script-evaluation) |
 | **Nexus_Meet** | Real-time video conferencing and virtual meeting application. | [\[Execute\]](https://github.com/sampreethg/Nexus_Meet) |
+>>>>>>> 15dd727a18c0062ab7f01e232d45a9a90d4bf2f4
 
 ---
 
@@ -95,7 +120,66 @@
 
 ---
 
+<<<<<<< HEAD
+### `>_ tail -f learning_and_development.log` *(Continuous Learning & Development)*
+
+- **AI Systems & Local LLMs:** Experimenting with quantization, Ollama, FAISS vector indexing, and multi-agent orchestration.
+- **Full-Stack Architecture:** Deepening expertise in TypeScript, Next.js App Router, FastAPI async patterns, and WebRTC signaling.
+- **DevOps & Cloud:** Building automated CI/CD pipelines with GitHub Actions, Docker containerization, and Vercel deployments.
+
+---
+
+### `>_ cat recognition.log` *(GitHub Recognition)*
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=sampreethg&theme=matrix&no-frame=false&margin-w=10&column=6" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+### `>_ ./activity_graph.sh` *(Contribution Activity)*
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sampreethg&bg_color=0d1117&color=00FF00&line=00FF00&point=ffffff&area=true&hide_border=false&border_color=00FF00" alt="GitHub Activity Graph" />
+
+</div>
+
+---
+
+### `>_ fortune | cowsay` *(Dev Quote)*
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=algolia" alt="Dev Quote" />
+
+</div>
+
+---
+
+### `>_ ls -la certifications/` *(Professional Certifications)*
+
+| Certification | Issuer | Status |
+| :--- | :--- | :---: |
+| *Add your certification name* | *Issuer (e.g., Google, AWS, Coursera)* | `Verified` |
+| *Add your certification name* | *Issuer* | `Verified` |
+
+---
+
+### `>_ cat collaboration.md` *(Collaboration & Opportunities)*
+
+- **Open to:** Software Engineering & AI/ML Internships, full-stack freelance projects, and hackathon teams.
+- **Collaborate on:** AI/RAG applications, developer tools, automation scripts, and real-time web apps.
+- **How to reach me:** Drop a message via email or connect through my portfolio below.
+
+---
+
+### `>_ netstat -an | grep CONNECTED` *(Professional Contact)*
+=======
 ### `>_ netstat -an | grep CONNECTED`
+>>>>>>> 15dd727a18c0062ab7f01e232d45a9a90d4bf2f4
 
 <div align="center">
 
